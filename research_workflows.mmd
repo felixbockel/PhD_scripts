@@ -1,0 +1,15 @@
+flowchart TD
+    subgraph RT["Prostate radiotherapy research"]
+        A["Research imaging and treatment-planning data"] --> B["Bash data transformation"]
+        B --> C["Prepared dose, contour and motion datasets"]
+        C --> D["R analysis"]
+        D --> E["DVH and dosimetric analysis"]
+        D --> F["Marker motion and positioning analysis"]
+        E --> G["Research interpretation"]
+        F --> G
+    end
+    subgraph MRI["Automated MRI phantom QA"]
+        H["MRI images acquired using defined ACR phantom protocol"] --> I["MATLAB main workflow"]
+        I --> J["Supporting MATLAB image-analysis functions"]
+        J --> K["QA measurements and analysis outputs"]
+    end
