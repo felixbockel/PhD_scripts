@@ -33,7 +33,7 @@ flowchart TD
  H --> I["MRI QA measurements"]
 ```
 
-Editable diagram: [`diagrams/research_workflows.mmd`](diagrams/research_workflows.mmd).
+Editable diagram: [`diagrams/research_workflows.mmd`](research_workflows.mmd).
 
 ## Documentation
 
