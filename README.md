@@ -37,13 +37,13 @@ Editable diagram: [`diagrams/research_workflows.mmd`](diagrams/research_workflow
 
 ## Documentation
 
-- [Research overview](docs/research_overview.md)
-- [Prostate radiotherapy](docs/prostate_radiotherapy.md)
-- [Image-guided radiotherapy](docs/image_guided_radiotherapy.md)
-- [Automated MRI QA](docs/mri_quality_assurance.md)
-- [Script catalogue](docs/script_catalogue.md)
-- [Software and reproducibility](docs/software_and_reproducibility.md)
-- [Development roadmap](docs/development_roadmap.md)
+- [Research overview](research_overview.md)
+- [Prostate radiotherapy](prostate_radiotherapy.md)
+- [Image-guided radiotherapy](image_guided_radiotherapy.md)
+- [Automated MRI QA](mri_quality_assurance.md)
+- [Script catalogue](script_catalogue.md)
+- [Software and reproducibility](software_and_reproducibility.md)
+- [Development roadmap](development_roadmap.md)
 - [Public repository review](PUBLIC_REPOSITORY_REVIEW.md)
 - [Licence decision](LICENSE_CHOICE.md)
 
